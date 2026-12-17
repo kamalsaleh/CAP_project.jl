@@ -6,10 +6,10 @@ authors = [
 	"Fabian Zickgraf <f.zickgraf@dashdos.com>"
 ]
 
-# Transpiled from GAP's LinearAlgebraForCAP v2026.12-01
+# Transpiled from GAP's LinearAlgebraForCAP v2026.12-02
 version = "0.2.9"
 
-# Current dependencies of GAP's LinearAlgebraForCAP v2026.12-01
+# Current dependencies of GAP's LinearAlgebraForCAP v2026.12-02
 # NeededOtherPackages:
 #   ToolsForHomalg >= 2026.04-01
 #   MatricesForHomalg >= 2026.04-01

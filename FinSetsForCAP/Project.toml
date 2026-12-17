@@ -6,10 +6,10 @@ authors = [
 	"Fabian Zickgraf <f.zickgraf@dashdos.com>"
 ]
 
-# Transpiled from GAP's FinSetsForCAP v2026.12-02
+# Transpiled from GAP's FinSetsForCAP v2026.12-03
 version = "0.4.2"
 
-# Current dependencies of GAP's FinSetsForCAP v2026.12-02
+# Current dependencies of GAP's FinSetsForCAP v2026.12-03
 # NeededOtherPackages:
 #   CAP >= 2026.12-03
 #   MonoidalCategories >= 2026.06-01

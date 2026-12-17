@@ -6,10 +6,10 @@ authors = [
 	"Fabian Zickgraf <f.zickgraf@dashdos.com>"
 ]
 
-# Transpiled from GAP's ModulePresentationsForCAP v2026.12-01
+# Transpiled from GAP's ModulePresentationsForCAP v2026.12-02
 version = "0.2.6"
 
-# Current dependencies of GAP's ModulePresentationsForCAP v2026.12-01
+# Current dependencies of GAP's ModulePresentationsForCAP v2026.12-02
 # NeededOtherPackages:
 #   MatricesForHomalg >= 2026.04-01
 #   CAP >= 2026.04-01

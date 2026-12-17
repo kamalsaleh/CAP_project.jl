@@ -6,10 +6,10 @@ authors = [
 	"Fabian Zickgraf <f.zickgraf@dashdos.com>"
 ]
 
-# Transpiled from GAP's LinearClosuresForCAP v2026.12-01
+# Transpiled from GAP's LinearClosuresForCAP v2026.12-02
 version = "0.2.8"
 
-# Current dependencies of GAP's LinearClosuresForCAP v2026.12-01
+# Current dependencies of GAP's LinearClosuresForCAP v2026.12-02
 # NeededOtherPackages:
 #   CAP >= 2026.04-01
 #   GroupsAsCategoriesForCAP >= 2025.07-01
