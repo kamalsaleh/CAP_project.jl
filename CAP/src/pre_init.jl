@@ -3,6 +3,9 @@
 
 using MatricesForHomalg
 
+# Keep CAP's categorical IsOne operation distinct from the matrix predicate.
+function IsOne end
+
 function JsonStringToGap end
 function GapToJsonString end
 
