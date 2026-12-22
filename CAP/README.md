@@ -25,6 +25,7 @@ Each badge confirms that Julia's General registry has an available release satis
 | --- | --- |
 | [AbstractAlgebra](https://github.com/JuliaRegistries/General/tree/master/A/AbstractAlgebra) | ![AbstractAlgebra release status](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhomalg-project%2FReleaseStatusForJuliaPackages%2Fmain%2FCAP_project.jl%2FCAP%2Fdependencies%2FAbstractAlgebra.json) |
 | [Base64](https://github.com/JuliaRegistries/General/tree/master/B/Base64) | ![Base64 release status](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhomalg-project%2FReleaseStatusForJuliaPackages%2Fmain%2FCAP_project.jl%2FCAP%2Fdependencies%2FBase64.json) |
+| [MatricesForHomalg](https://github.com/JuliaRegistries/General/tree/master/M/MatricesForHomalg) | ![MatricesForHomalg release status](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhomalg-project%2FReleaseStatusForJuliaPackages%2Fmain%2FCAP_project.jl%2FCAP%2Fdependencies%2FMatricesForHomalg.json) |
 | [Nemo](https://github.com/JuliaRegistries/General/tree/master/N/Nemo) | ![Nemo release status](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhomalg-project%2FReleaseStatusForJuliaPackages%2Fmain%2FCAP_project.jl%2FCAP%2Fdependencies%2FNemo.json) |
 
 The badge data is refreshed every hour by the [central release-status workflow][ReleaseStatusWorkflow].

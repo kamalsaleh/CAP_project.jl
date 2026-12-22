@@ -91,3 +91,11 @@ function Show( c::Union{IsCapCategoryObject.abstract_type, IsCapCategoryMorphism
         Show( str; scale = scale, width = width, height = height )
     end
 end
+
+# export all functions of MatricesForHomalg to CAP
+for n in names(MatricesForHomalg; all=true, imported=true)
+    if Base.isexported(MatricesForHomalg, n) && n ∉ ExcludedNames &&
+           (!isdefined(MatricesForHomalg, n) || !(getfield(MatricesForHomalg, n) isa Module))
+            Core.eval(@__MODULE__, Expr(:export, n))
+    end
+end
