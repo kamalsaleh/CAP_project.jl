@@ -1,7 +1,5 @@
-# IsZero/IsOne: specialize the broad matrix filter for ring elements.
-@InstallMethod( IsZero, [ IsHomalgMatrix ], M -> MatricesForHomalg.IsZero( M ) );
+# IsOne: specialize the broad matrix filter for ring elements.
 @InstallMethod( IsOne, [ IsHomalgMatrix ], M -> MatricesForHomalg.IsOne( M ) );
-@InstallMethod( IsZero, [ IsHomalgRingElement ], e -> MatricesForHomalg.IsZero( e ) );
 @InstallMethod( IsOne, [ IsHomalgRingElement ], e -> isone( e ) );
 @InstallMethod( StringGAP, [ IsHomalgRing ], RingName );
 @InstallMethod( ViewString, [ IsHomalgRingElement ], StringDisplay );
